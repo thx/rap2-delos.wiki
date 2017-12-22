@@ -1,1 +1,19 @@
-Welcome to the rap2-delos wiki!
+## RAP2工作计划
+
+以下为目前的计划，按优先级培训。有问题欢迎在Issue、钉钉群、邮件(bosn@outlook.com)中反馈。
+
+### 计划中
+
+* Postman API导出 10%
+  * Postman API调研 DONE
+* 安全升级 0%
+* 项目路由，类似RAP1根据相对路径匹配对应接口 0%
+* Issues区域标记为PLANED的计划内需求清理
+
+
+### 已完成
+
+* 修复更新项目成员时提交整个项目的BUG
+* RAP2技术调研及技术/运维交接
+* 支持Restful API的参数化URL
+* 系统API文档完善
