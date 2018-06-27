@@ -1,12 +1,5 @@
 # RAP2文档
 
-### 部署
-请看README.md，需要部署rap2-delos(后端node服务)和rap2-dolores(前端静态React包)两个包
-
-### 使用方法
-正在写...
-
-### 常见问题
-
-* 如何自定义JSONP的callback参数？
-  * 在URL中填写[callback]=xxx即可指定xxx为回调参数，例如URL填写`test?[callback]=foo`，则当mock接口收到test?foo=abc时，返回数据格式为：`abc({data: {})`
+* 部署手册 - 请看README.md
+* [用户手册](user_manual)
+* [常见问题](faq)
