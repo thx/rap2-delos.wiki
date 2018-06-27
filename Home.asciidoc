@@ -5,3 +5,5 @@
 * [常见问题](https://github.com/thx/rap2-delos/wiki/faq)
 
 [用户手册](user_manual)
+
+link:faq[haha]
