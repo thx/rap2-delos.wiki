@@ -3,3 +3,4 @@
 * 部署手册 - 请看README.md
 * link:user_manual[用户手册]
 * link:faq[常见问题]
+* link:docker[Docker部署帮助]
