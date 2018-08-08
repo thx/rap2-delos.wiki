@@ -1,8 +1,0 @@
-# RAP2文档
-### 部署RAP2
-[部署手册](https://github.com/thx/rap2-delos)
-
-### 其它资料
-* link:user_manual[用户手册]
-* link:faq[常见问题]
-* link:docker[Docker部署帮助]
