@@ -1,6 +1,6 @@
 # RAP2文档
 
-* [部署手册](https://github.com/thx/rap2-delos)
+* link:(https://github.com/thx/rap2-delos)[部署手册]
 * link:user_manual[用户手册]
 * link:faq[常见问题]
 * link:docker[Docker部署帮助]
