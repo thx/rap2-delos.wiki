@@ -4,6 +4,12 @@
 
 * 感谢@blackdog1987 完善了该文档，地址：https://github.com/blackdog1987/rap2-delos/wiki/FAQ
 
+### Mock规则相关
+
+#### 如何通过不同的请求参数值，返回不同结果？例如通过请求query id的输入，来输出？
+
+可以的，通过语法：`$identifier$` 即可，例如请求参数`id`，响应体重，将初始值设置为：`result is $id$`，如果实际请求输入的值为id=39，则该字段返回：`result is 39`
+
 ### 环境配置
 
 #### 如何后台运行
